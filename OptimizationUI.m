@@ -1,4 +1,4 @@
-function OptimizationUI_Layout()
+function OptimizationUI()
     % Optimization UI - Taslak Çizime Göre Düzenlenmiş Versiyon
     
     % Ana Figür Oluşturma
